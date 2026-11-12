@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://dui85qxfip4by"]
+
+[ext_resource type="Script" uid="uid://ctamtkn1f75t5" path="res://src/menus/main_menu.gd" id="1_jn3jh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0k70"]
+font_size = 64
+
+[node name="MainMenu" type="Control" unique_id=1765581742]
+process_mode = 1
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_jn3jh")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1046450147]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -800.0
+offset_top = -450.0
+offset_right = 800.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.9019608, 0.65882355, 1, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background" unique_id=1896238913]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -800.0
+offset_top = -366.5
+offset_right = 800.0
+offset_bottom = 366.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Background/VBoxContainer" unique_id=234780727]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "LotteMite"
+label_settings = SubResource("LabelSettings_u0k70")
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="Background/VBoxContainer" unique_id=247562020]
+custom_maximum_size = Vector2(275, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="StartButton" type="Button" parent="Background/VBoxContainer/Buttons" unique_id=1239797035]
+custom_minimum_size = Vector2(275, 92)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+text = "Start Game"
+
+[node name="SettingsButton" type="Button" parent="Background/VBoxContainer/Buttons" unique_id=486388779]
+custom_minimum_size = Vector2(275, 92)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="Background/VBoxContainer/Buttons" unique_id=1844806410]
+custom_minimum_size = Vector2(275, 92)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 10
+text = "Quit Game"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=508072472]
+
+[connection signal="pressed" from="Background/VBoxContainer/Buttons/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="Background/VBoxContainer/Buttons/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="Background/VBoxContainer/Buttons/QuitButton" to="." method="_on_quit_button_pressed"]
