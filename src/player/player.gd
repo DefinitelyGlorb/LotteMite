@@ -7,7 +7,6 @@ var hovering = false
 
 func _ready() -> void:
 	%HealthBar.max_value = PlayerStats.max_health
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	
 func _physics_process(delta: float) -> void:
 	const SPEED = 8.0

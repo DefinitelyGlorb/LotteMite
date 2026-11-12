@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://rjux5tluqn7a"]
 
+[ext_resource type="Script" uid="uid://dskgvw7mw02jm" path="res://src/levels/prototypes/test_level/test_level.gd" id="1_8b1w5"]
 [ext_resource type="Material" uid="uid://eh75qyobma8f" path="res://assets/levels/materials/placeholders/platform.tres" id="1_30ion"]
 [ext_resource type="Material" uid="uid://cnyp7csl5pfco" path="res://assets/levels/materials/placeholders/bridge.tres" id="2_fveep"]
 [ext_resource type="PackedScene" uid="uid://ck1yeut5pyl2v" path="res://src/enemies/enemy.tscn" id="3_0t02t"]
@@ -18,7 +19,8 @@ fog_sky_affect = 0.773
 fog_height = 0.17
 fog_height_density = 0.1452
 
-[node name="Game" type="Node3D" unique_id=1032018045]
+[node name="TestLevel" type="Node3D" unique_id=1032018045]
+script = ExtResource("1_8b1w5")
 
 [node name="Scene Environment" type="Node3D" parent="." unique_id=1771271297]
 
