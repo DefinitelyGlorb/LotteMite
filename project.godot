@@ -24,6 +24,7 @@ PlayerStats="*uid://dyfsqq7i4d2h2"
 
 window/size/viewport_width=1600
 window/size/viewport_height=900
+window/size/resizable=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

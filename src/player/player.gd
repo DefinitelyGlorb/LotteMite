@@ -44,9 +44,11 @@ func _process(_delta: float) -> void:
 		health_depleted.emit()
 	
 func _unhandled_input(event: InputEvent) -> void:
+	var sensitivity = PlayerSettings.settings[&'look_sensitivity']
+	
 	if event is InputEventMouseMotion:
-		%CameraPivot.rotation_degrees.y -= event.relative.x * PlayerSettings.sensitivity
-		%CameraPivot.rotation_degrees.x += event.relative.y * PlayerSettings.sensitivity
+		%CameraPivot.rotation_degrees.y -= event.relative.x * sensitivity
+		%CameraPivot.rotation_degrees.x += event.relative.y * sensitivity
 		%CameraPivot.rotation_degrees.x = clamp(%CameraPivot.rotation_degrees.x, -30.0, 60.0)
 		
 func take_damage() -> void:
