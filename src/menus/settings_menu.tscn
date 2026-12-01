@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c1bhimq5egvys"]
 
 [ext_resource type="Script" uid="uid://yjv1vtqudmui" path="res://src/menus/settings_menu.gd" id="1_ybp5d"]
+[ext_resource type="Script" uid="uid://k3koisbiblaf" path="res://src/menus/button.gd" id="2_ll73j"]
 
 [node name="SettingsMenu" type="Control" unique_id=846167593]
 process_mode = 2
@@ -24,23 +25,23 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="Settings" type="VBoxContainer" parent="PanelContainer" unique_id=1741333674]
+[node name="Menu" type="VBoxContainer" parent="PanelContainer" unique_id=1741333674]
 propagate_maximum_size = false
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/Settings" unique_id=1588153381]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/Menu" unique_id=1588153381]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 size_flags_horizontal = 4
-size_flags_vertical = 6
+size_flags_vertical = 10
 
-[node name="MasterVolume" type="VBoxContainer" parent="PanelContainer/Settings/HBoxContainer" unique_id=1295011714]
+[node name="MasterVolume" type="VBoxContainer" parent="PanelContainer/Menu/HBoxContainer" unique_id=1295011714]
 propagate_maximum_size = false
 layout_mode = 2
 size_flags_horizontal = 2
 size_flags_vertical = 2
 
-[node name="Label" type="Label" parent="PanelContainer/Settings/HBoxContainer/MasterVolume" unique_id=1262492936]
+[node name="Label" type="Label" parent="PanelContainer/Menu/HBoxContainer/MasterVolume" unique_id=1262492936]
 custom_minimum_size = Vector2(425, 40)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -48,78 +49,78 @@ size_flags_vertical = 8
 theme_override_font_sizes/font_size = 24
 text = "Master Volume"
 
-[node name="MasterVolumeSlider" type="HSlider" parent="PanelContainer/Settings/HBoxContainer/MasterVolume" unique_id=1868990711]
+[node name="MasterVolumeSlider" type="HSlider" parent="PanelContainer/Menu/HBoxContainer/MasterVolume" unique_id=1868990711]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-max_value = 1.0
+min_value = -6.0
+max_value = 6.0
 step = 0.1
-value = 0.5
 
-[node name="MusicVolume" type="VBoxContainer" parent="PanelContainer/Settings/HBoxContainer" unique_id=511918731]
+[node name="MusicVolume" type="VBoxContainer" parent="PanelContainer/Menu/HBoxContainer" unique_id=511918731]
 propagate_maximum_size = false
 layout_mode = 2
 size_flags_vertical = 2
 
-[node name="Label" type="Label" parent="PanelContainer/Settings/HBoxContainer/MusicVolume" unique_id=1200730490]
+[node name="Label" type="Label" parent="PanelContainer/Menu/HBoxContainer/MusicVolume" unique_id=1200730490]
 custom_minimum_size = Vector2(425, 40)
 layout_mode = 2
 size_flags_vertical = 8
 theme_override_font_sizes/font_size = 24
 text = "Music Volume"
 
-[node name="MusicVolumeSlider" type="HSlider" parent="PanelContainer/Settings/HBoxContainer/MusicVolume" unique_id=2072758053]
+[node name="MusicVolumeSlider" type="HSlider" parent="PanelContainer/Menu/HBoxContainer/MusicVolume" unique_id=2072758053]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-max_value = 1.0
+min_value = -6.0
+max_value = 6.0
 step = 0.1
-value = 0.5
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/Settings" unique_id=66985336]
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/Menu" unique_id=66985336]
 layout_mode = 2
 size_flags_horizontal = 4
-size_flags_vertical = 2
+size_flags_vertical = 6
 
-[node name="SFXVolume" type="VBoxContainer" parent="PanelContainer/Settings/HBoxContainer2" unique_id=782569181]
+[node name="SFXVolume" type="VBoxContainer" parent="PanelContainer/Menu/HBoxContainer2" unique_id=782569181]
 propagate_maximum_size = false
 layout_mode = 2
 size_flags_vertical = 2
 
-[node name="Label" type="Label" parent="PanelContainer/Settings/HBoxContainer2/SFXVolume" unique_id=1708814259]
+[node name="Label" type="Label" parent="PanelContainer/Menu/HBoxContainer2/SFXVolume" unique_id=1708814259]
 custom_minimum_size = Vector2(425, 40)
 layout_mode = 2
 size_flags_vertical = 8
 theme_override_font_sizes/font_size = 24
 text = "SFX Volume"
 
-[node name="SFXVolumeSlider" type="HSlider" parent="PanelContainer/Settings/HBoxContainer2/SFXVolume" unique_id=1755213119]
+[node name="SFXVolumeSlider" type="HSlider" parent="PanelContainer/Menu/HBoxContainer2/SFXVolume" unique_id=1755213119]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-max_value = 1.0
+min_value = -6.0
+max_value = 6.0
 step = 0.1
-value = 0.5
 
-[node name="LookSensitivity" type="VBoxContainer" parent="PanelContainer/Settings/HBoxContainer2" unique_id=2063863773]
+[node name="LookSensitivity" type="VBoxContainer" parent="PanelContainer/Menu/HBoxContainer2" unique_id=2063863773]
 propagate_maximum_size = false
 layout_mode = 2
-size_flags_vertical = 2
+size_flags_vertical = 6
 
-[node name="Label" type="Label" parent="PanelContainer/Settings/HBoxContainer2/LookSensitivity" unique_id=1847743297]
+[node name="Label" type="Label" parent="PanelContainer/Menu/HBoxContainer2/LookSensitivity" unique_id=1847743297]
 custom_minimum_size = Vector2(425, 40)
 layout_mode = 2
 size_flags_vertical = 8
 theme_override_font_sizes/font_size = 24
 text = "Look Sensitivity"
 
-[node name="LookSensitivitySlider" type="HSlider" parent="PanelContainer/Settings/HBoxContainer2/LookSensitivity" unique_id=42661978]
+[node name="LookSensitivitySlider" type="HSlider" parent="PanelContainer/Menu/HBoxContainer2/LookSensitivity" unique_id=42661978]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
@@ -130,17 +131,19 @@ max_value = 1.5
 step = 0.1
 value = 0.7999999999999999
 
-[node name="BackButton" type="Button" parent="PanelContainer/Settings" unique_id=984636560]
+[node name="BackButton" type="Button" parent="PanelContainer/Menu" unique_id=984636560]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(275, 92)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 text = "Back"
+script = ExtResource("2_ll73j")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=888060127]
 
-[connection signal="value_changed" from="PanelContainer/Settings/HBoxContainer/MasterVolume/MasterVolumeSlider" to="." method="_on_master_volume_slider_value_changed"]
-[connection signal="value_changed" from="PanelContainer/Settings/HBoxContainer/MusicVolume/MusicVolumeSlider" to="." method="_on_music_volume_slider_value_changed"]
-[connection signal="value_changed" from="PanelContainer/Settings/HBoxContainer2/SFXVolume/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_value_changed"]
-[connection signal="value_changed" from="PanelContainer/Settings/HBoxContainer2/LookSensitivity/LookSensitivitySlider" to="." method="_on_look_sensitivity_slider_value_changed"]
-[connection signal="pressed" from="PanelContainer/Settings/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="value_changed" from="PanelContainer/Menu/HBoxContainer/MasterVolume/MasterVolumeSlider" to="." method="_on_master_volume_slider_value_changed"]
+[connection signal="value_changed" from="PanelContainer/Menu/HBoxContainer/MusicVolume/MusicVolumeSlider" to="." method="_on_music_volume_slider_value_changed"]
+[connection signal="value_changed" from="PanelContainer/Menu/HBoxContainer2/SFXVolume/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_value_changed"]
+[connection signal="value_changed" from="PanelContainer/Menu/HBoxContainer2/LookSensitivity/LookSensitivitySlider" to="." method="_on_look_sensitivity_slider_value_changed"]
+[connection signal="pressed" from="PanelContainer/Menu/BackButton" to="." method="_on_back_button_pressed"]
