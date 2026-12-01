@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://2ehipp0d7er4"]
 
 [ext_resource type="Script" uid="uid://f5ivvekaiph5" path="res://src/menus/pause_menu.gd" id="1_pido5"]
+[ext_resource type="Script" uid="uid://k3koisbiblaf" path="res://src/menus/button.gd" id="2_i70bi"]
 
 [node name="PauseMenu" type="Control" unique_id=1361507797]
 process_mode = 2
@@ -42,6 +43,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 text = "Settings"
+script = ExtResource("2_i70bi")
 
 [node name="ExitLevelButton" type="Button" parent="PanelContainer/Buttons/LeftRow" unique_id=97107205]
 custom_minimum_size = Vector2(275, 92)
@@ -49,6 +51,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 text = "Exit Level"
+script = ExtResource("2_i70bi")
 
 [node name="RightRow" type="VBoxContainer" parent="PanelContainer/Buttons" unique_id=834405548]
 layout_mode = 2
@@ -61,6 +64,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 text = "Main Menu"
+script = ExtResource("2_i70bi")
 
 [node name="QuitButton" type="Button" parent="PanelContainer/Buttons/RightRow" unique_id=558523588]
 custom_minimum_size = Vector2(275, 92)
@@ -68,6 +72,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 text = "Quit Game"
+script = ExtResource("2_i70bi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1405378658]
 

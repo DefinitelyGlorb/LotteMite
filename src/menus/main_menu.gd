@@ -4,6 +4,9 @@ extends Control
 @onready var level = preload("res://src/levels/prototypes/test_level/test_level.tscn")
 
 func _on_start_button_pressed() -> void:
+	if %AudioStreamPlayer.playing:
+		%AudioStreamPlayer.stop()
+		
 	var new_level = level.instantiate()
 	get_node("../../Levels").add_child(new_level)
 	queue_free()
