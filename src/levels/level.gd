@@ -1,6 +1,6 @@
 extends Node3D
 
-@onready var pause_menu = preload("res://src/menus/pause_menu.tscn")
+@onready var pause_menu = preload("res://src/menus/pause_menu/pause_menu.tscn")
 @onready var music = preload("res://assets/music/Stage.mp3")
 @onready var music_player = AudioStreamPlayer.new()
 

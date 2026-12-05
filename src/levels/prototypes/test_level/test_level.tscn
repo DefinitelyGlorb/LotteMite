@@ -5,6 +5,8 @@
 [ext_resource type="Material" uid="uid://cnyp7csl5pfco" path="res://assets/levels/materials/placeholders/bridge.tres" id="2_fveep"]
 [ext_resource type="PackedScene" uid="uid://ck1yeut5pyl2v" path="res://src/enemies/enemy.tscn" id="3_0t02t"]
 [ext_resource type="PackedScene" uid="uid://cthkgrpb6tt6m" path="res://src/player/player.tscn" id="3_fveep"]
+[ext_resource type="PackedScene" uid="uid://wm3akd7f63f7" path="res://src/objects/orb/orb.tscn" id="6_04ssc"]
+[ext_resource type="PackedScene" uid="uid://umwn0u60oo5n" path="res://src/objects/gate/gate.tscn" id="7_2bp7b"]
 
 [sub_resource type="Environment" id="Environment_u0k70"]
 background_mode = 1
@@ -22,18 +24,18 @@ fog_height_density = 0.1452
 [node name="TestLevel" type="Node3D" unique_id=1032018045]
 script = ExtResource("1_8b1w5")
 
-[node name="Scene Environment" type="Node3D" parent="." unique_id=1771271297]
+[node name="Environment" type="Node3D" parent="." unique_id=1771271297]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Scene Environment" unique_id=1873325092]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" unique_id=1873325092]
 transform = Transform3D(0.8660254, -0.3535534, 0.3535534, 0, 0.7071068, 0.7071068, -0.5, -0.61237246, 0.61237246, 9.549388, 14.04796, 12.564552)
 shadow_enabled = true
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="Scene Environment" unique_id=1935331987]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" unique_id=1935331987]
 environment = SubResource("Environment_u0k70")
 
 [node name="Platforms" type="Node3D" parent="." unique_id=1943162989]
 
-[node name="CSGBox3D" type="CSGBox3D" parent="Platforms" unique_id=1077609760]
+[node name="Platform" type="CSGBox3D" parent="Platforms" unique_id=1077609760]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.099999905, -2.5, 0)
 use_collision = true
 collision_layer = 16
@@ -41,7 +43,23 @@ collision_mask = 17
 size = Vector3(10, 5, 10)
 material = ExtResource("1_30ion")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="Platforms" unique_id=922741484]
+[node name="Platform2" type="CSGBox3D" parent="Platforms" unique_id=1028011572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.1, -2.5, 16)
+use_collision = true
+collision_layer = 16
+collision_mask = 17
+size = Vector3(10, 5, 10)
+material = ExtResource("1_30ion")
+
+[node name="Platform3" type="CSGBox3D" parent="Platforms" unique_id=310872382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1000004, 0.5, 18)
+use_collision = true
+collision_layer = 16
+collision_mask = 17
+size = Vector3(10, 5, 10)
+material = ExtResource("1_30ion")
+
+[node name="Platform4" type="CSGBox3D" parent="Platforms" unique_id=922741484]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.6, -2.5, 0)
 operation = 2
 use_collision = true
@@ -50,15 +68,16 @@ collision_mask = 17
 size = Vector3(13, 5, 10)
 material = ExtResource("1_30ion")
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="Platforms" unique_id=1028011572]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.1, -2.5, 16)
+[node name="Platform5" type="CSGBox3D" parent="Platforms" unique_id=202910770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.6, -2.5, 0)
+operation = 2
 use_collision = true
 collision_layer = 16
 collision_mask = 17
-size = Vector3(10, 5, 10)
+size = Vector3(13, 5, 6)
 material = ExtResource("1_30ion")
 
-[node name="CSGBox3D5" type="CSGBox3D" parent="Platforms" unique_id=1978551602]
+[node name="Bridge" type="CSGBox3D" parent="Platforms" unique_id=1978551602]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.10000038, 0.46673584, 9)
 use_collision = true
 collision_layer = 16
@@ -66,31 +85,7 @@ collision_mask = 17
 size = Vector3(4, 1.0665283, 5)
 material = ExtResource("2_fveep")
 
-[node name="CSGBox3D8" type="CSGBox3D" parent="Platforms" unique_id=945195507]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.1, -0.53326416, 8)
-use_collision = true
-collision_layer = 16
-collision_mask = 17
-size = Vector3(3, 1.0665283, 6)
-material = ExtResource("2_fveep")
-
-[node name="CSGBox3D10" type="CSGBox3D" parent="Platforms" unique_id=2119998212]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.1, -0.53326416, 8)
-use_collision = true
-collision_layer = 16
-collision_mask = 17
-size = Vector3(3, 1.0665283, 6)
-material = ExtResource("2_fveep")
-
-[node name="CSGBox3D9" type="CSGBox3D" parent="Platforms" unique_id=1685751876]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.1, -0.53326416, -1)
-use_collision = true
-collision_layer = 16
-collision_mask = 17
-size = Vector3(4, 1.0665283, 6)
-material = ExtResource("2_fveep")
-
-[node name="CSGBox3D6" type="CSGBox3D" parent="Platforms" unique_id=418582627]
+[node name="Bridge2" type="CSGBox3D" parent="Platforms" unique_id=418582627]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -10.1, 0.46673584, 17)
 use_collision = true
 collision_layer = 16
@@ -98,18 +93,42 @@ collision_mask = 17
 size = Vector3(4, 1.0665283, 5)
 material = ExtResource("2_fveep")
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="Platforms" unique_id=310872382]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1000004, 0.5, 18)
+[node name="Bridge3" type="CSGBox3D" parent="Platforms" unique_id=945195507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.1, -0.53326416, 8)
 use_collision = true
 collision_layer = 16
 collision_mask = 17
-size = Vector3(10, 5, 10)
-material = ExtResource("1_30ion")
+size = Vector3(3, 1.0665283, 6)
+material = ExtResource("2_fveep")
+
+[node name="Bridge4" type="CSGBox3D" parent="Platforms" unique_id=1685751876]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.1, -0.53326416, -1)
+use_collision = true
+collision_layer = 16
+collision_mask = 17
+size = Vector3(4, 1.0665283, 6)
+material = ExtResource("2_fveep")
+
+[node name="Bridge5" type="CSGBox3D" parent="Platforms" unique_id=2119998212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.1, -0.53326416, 8)
+use_collision = true
+collision_layer = 16
+collision_mask = 17
+size = Vector3(3, 1.0665283, 6)
+material = ExtResource("2_fveep")
 
 [node name="Enemies" type="Node3D" parent="." unique_id=1156762045]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.933523, 0, 0)
 
 [node name="enemy" parent="Enemies" unique_id=1434301549 instance=ExtResource("3_0t02t")]
 
+[node name="Objects" type="Node3D" parent="." unique_id=860616427]
+
+[node name="Orb" parent="Objects" unique_id=1415703399 instance=ExtResource("6_04ssc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77220917, 4.5862603, 18.496843)
+
 [node name="Player" parent="." unique_id=377750415 instance=ExtResource("3_fveep")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.041, 0, -0.248)
+
+[node name="Gate" parent="." unique_id=672847963 instance=ExtResource("7_2bp7b")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -29.302275, 0, 0.00031208992)
