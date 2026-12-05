@@ -4,6 +4,7 @@ signal health_depleted
 
 var health = PlayerStats.max_health
 var hovering = false
+var orbs = 0
 
 func _ready() -> void:
 	%HealthBar.max_value = PlayerStats.max_health
@@ -42,7 +43,17 @@ func _process(_delta: float) -> void:
 	%HealthBar.value = health
 	if health <= 0:
 		health_depleted.emit()
-	
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("interact"):
+		var prompt = get_tree().root.find_child("*Prompt", true, false)
+		if prompt != null and prompt.is_class(&'Label'):
+			interact(prompt)
+		
+func interact(prompt: Label) -> void:
+	if "interact" in prompt.text:
+		prompt.get_parent().interact()
+		
 func _unhandled_input(event: InputEvent) -> void:
 	var sensitivity = PlayerSettings.get_setting(&'look_sensitivity')
 	
@@ -54,7 +65,18 @@ func _unhandled_input(event: InputEvent) -> void:
 func take_damage() -> void:
 	health -= 1	
 
+func collect_orb() -> void:
+	orbs += 1
+	
+func use_orb() -> void:
+	orbs -= 1
+	
+func _on_interactbox_body_entered(body: Node3D) -> void:
+	if body.has_method("collect"):
+		body.collect()
+		if body.name == "Orb" :
+			collect_orb()
+	
 func _on_hurtbox_body_entered(body: Node3D) -> void:
 	if body.has_method("attack"):
 		take_damage()
-	 

@@ -4,7 +4,11 @@
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_u0k70"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rna57"]
+
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_t1j5l"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_w6jl2"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u0k70"]
 
@@ -15,10 +19,10 @@ script = ExtResource("1_4anbu")
 [node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=631723895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("CapsuleMesh_u0k70")
+material = SubResource("StandardMaterial3D_rna57")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2110386128]
 transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 1, 0)
-visible = false
 shape = SubResource("CapsuleShape3D_t1j5l")
 debug_fill = false
 
@@ -27,6 +31,16 @@ unique_name_in_owner = true
 visible = false
 target_position = Vector3(0, -2, 0)
 collision_mask = 16
+
+[node name="Interactbox" type="Area3D" parent="." unique_id=882754535]
+visible = false
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactbox" unique_id=955730264]
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_w6jl2")
+debug_color = Color(0.7411765, 0.7058824, 0.4392157, 0.41960785)
 
 [node name="Hurtbox" type="Area3D" parent="." unique_id=261447977]
 unique_name_in_owner = true
@@ -49,8 +63,10 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0
 
 [node name="HealthBar" type="ProgressBar" parent="." unique_id=1432562334]
 unique_name_in_owner = true
+visible = false
 offset_right = 221.0
 offset_bottom = 52.0
 value = 100.0
 
+[connection signal="body_entered" from="Interactbox" to="." method="_on_interactbox_body_entered"]
 [connection signal="body_entered" from="Hurtbox" to="." method="_on_hurtbox_body_entered"]
