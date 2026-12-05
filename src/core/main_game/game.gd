@@ -1,11 +1,11 @@
 extends Node
 
-@onready var main_menu = preload("res://src/menus/main_menu.tscn")
+@onready var main_menu = preload("res://src/menus/main_menu/main_menu.tscn")
 
 func _ready() -> void:
 	load_main_menu()
 	
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	AudioServer.set_bus_volume_db(0, PlayerSettings.get_setting(&'master_volume'))
 	AudioServer.set_bus_volume_db(1, PlayerSettings.get_setting(&'music_volume'))
 	AudioServer.set_bus_volume_db(2, PlayerSettings.get_setting(&'sfx_volume'))
