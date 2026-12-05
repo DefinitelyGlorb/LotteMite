@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dui85qxfip4by"]
 
-[ext_resource type="Script" uid="uid://ctamtkn1f75t5" path="res://src/menus/main_menu.gd" id="1_jn3jh"]
+[ext_resource type="Script" uid="uid://ctamtkn1f75t5" path="res://src/menus/main_menu/main_menu.gd" id="1_jn3jh"]
 [ext_resource type="Script" uid="uid://k3koisbiblaf" path="res://src/menus/button.gd" id="2_ovqpg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_u0k70"]

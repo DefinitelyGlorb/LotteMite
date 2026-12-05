@@ -1,6 +1,6 @@
 extends Control
 
-@onready var settings = preload("res://src/menus/settings_menu.tscn")
+@onready var settings = preload("res://src/menus/settings_menu/settings_menu.tscn")
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):

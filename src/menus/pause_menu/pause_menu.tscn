@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://2ehipp0d7er4"]
 
-[ext_resource type="Script" uid="uid://f5ivvekaiph5" path="res://src/menus/pause_menu.gd" id="1_pido5"]
+[ext_resource type="Script" uid="uid://f5ivvekaiph5" path="res://src/menus/pause_menu/pause_menu.gd" id="1_pido5"]
 [ext_resource type="Script" uid="uid://k3koisbiblaf" path="res://src/menus/button.gd" id="2_i70bi"]
 
 [node name="PauseMenu" type="Control" unique_id=1361507797]
