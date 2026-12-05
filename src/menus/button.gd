@@ -13,7 +13,6 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if is_hovered() and not sfx_played:
 		sfx_player.stream = hover_sfx
-		sfx_player.stream
 		sfx_player.play()
 		sfx_played = true
 	if not is_hovered():
