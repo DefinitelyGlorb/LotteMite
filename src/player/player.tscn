@@ -52,14 +52,16 @@ collision_layer = 0
 shape = SubResource("CapsuleShape3D_u0k70")
 debug_color = Color(0.86183494, 0.34409165, 0.29379618, 0.41960785)
 
-[node name="CameraPivot" type="Node3D" parent="." unique_id=748637548]
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1032307619]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 1.4085749, 0)
-visible = false
 
-[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1910189744]
-unique_name_in_owner = true
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, -5)
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=942109551]
+collision_mask = 16
+spring_length = -5.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1910189744]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1.0000001, 2.9802322e-08, -8.7422784e-08, 2.9802322e-08, -1.0000001, 0, -1.1920929e-07, -5.0000005)
 
 [node name="HealthBar" type="ProgressBar" parent="." unique_id=1432562334]
 unique_name_in_owner = true
