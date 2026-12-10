@@ -6,10 +6,13 @@ extends Node3D
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_PAUSABLE
+	music = preload("res://assets/music/Stage.mp3")
 	
 func _process(_delta: float) -> void:
 	if not get_tree().paused:
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		if not music_player.playing:
+			play_music()
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):
@@ -19,7 +22,8 @@ func _input(event: InputEvent) -> void:
 			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 			get_tree().paused = true
 		
-func play() -> void:
+func play_music() -> void:
+	music_player.stream = music
 	music.loop = true
 	music_player.autoplay = true
 	music_player.bus = AudioServer.get_bus_name(1)
