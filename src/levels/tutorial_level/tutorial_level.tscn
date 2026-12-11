@@ -4,7 +4,7 @@
 [ext_resource type="Material" uid="uid://eh75qyobma8f" path="res://assets/levels/materials/placeholders/platform.tres" id="2_v20xw"]
 [ext_resource type="PackedScene" uid="uid://umwn0u60oo5n" path="res://src/objects/gate/gate.tscn" id="3_n3xkx"]
 [ext_resource type="Material" uid="uid://cn8bv2etq4iy0" path="res://assets/levels/materials/placeholders/wall.tres" id="3_vvhrd"]
-[ext_resource type="PackedScene" uid="uid://wm3akd7f63f7" path="res://src/objects/orb/orb.tscn" id="4_ru1ey"]
+[ext_resource type="PackedScene" uid="uid://b5ngr764fr1y7" path="res://src/objects/orb/orb.tscn" id="4_ru1ey"]
 [ext_resource type="PackedScene" uid="uid://cthkgrpb6tt6m" path="res://src/player/player.tscn" id="5_l56rb"]
 [ext_resource type="Texture2D" uid="uid://yhv06iperhyu" path="res://assets/levels/textures/cat.jpg" id="7_t4aiy"]
 [ext_resource type="Script" uid="uid://byn3w6coxcwqo" path="res://src/levels/tutorial_level/cat.gd" id="8_klj4c"]
