@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://wm3akd7f63f7"]
+[gd_scene format=3 uid="uid://b5ngr764fr1y7"]
 
 [ext_resource type="Script" uid="uid://2t57qxcmdst1" path="res://src/objects/orb/orb.gd" id="1_e3xtv"]
 
@@ -23,6 +23,39 @@ tracks/0/keys = {
 "update": 0,
 "values": [Vector3(1, 1, 1)]
 }
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CSGMesh3D:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CSGMesh3D:position:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CSGMesh3D:position:z")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
 
 [sub_resource type="Animation" id="Animation_p0oje"]
 resource_name = "collect"
@@ -40,10 +73,49 @@ tracks/0/keys = {
 "values": [Vector3(1, 1, 1), Vector3(1.25, 1.25, 1.25), Vector3(0.5, 0.5, 0.5), Vector3(0, 0, 0)]
 }
 
+[sub_resource type="Animation" id="Animation_e3xtv"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CSGMesh3D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(3, 3, 3, 3, 3),
+"points": PackedFloat32Array(0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0),
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CSGMesh3D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(3, 3, 3, 3, 3),
+"points": PackedFloat32Array(0.1, -0.125, 0.025, 0.125, -0.025, 8.09996e-09, -0.125, 0.05, 0.125, -0.05, -0.1, -0.125, 2.02499e-09, 0.125, -2.02499e-09, 0, -0.125, -0.05, 0.125, 0.05, 0.1, -0.125, -0.025, 0.125, 0.025),
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CSGMesh3D:position:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(3, 3, 3, 3, 3),
+"points": PackedFloat32Array(0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0, 0, -0.125, 0, 0.125, 0),
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2)
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_851v3"]
 _data = {
 &"RESET": SubResource("Animation_851v3"),
-&"collect": SubResource("Animation_p0oje")
+&"collect": SubResource("Animation_p0oje"),
+&"idle": SubResource("Animation_e3xtv")
 }
 
 [node name="Orb" type="StaticBody3D" unique_id=1920963404]
@@ -58,6 +130,7 @@ visible = false
 shape = SubResource("SphereShape3D_u0k70")
 
 [node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1800540020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
 mesh = SubResource("SphereMesh_u0k70")
 material = SubResource("StandardMaterial3D_t1j5l")
 
