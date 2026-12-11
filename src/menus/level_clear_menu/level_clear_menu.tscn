@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c2mi6hgqp1kcw"]
+
+[ext_resource type="Script" uid="uid://k3koisbiblaf" path="res://src/menus/button.gd" id="1_0ixd3"]
+
+[node name="LevelClearMenu" type="Control" unique_id=125675039]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=954306624]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -150.0
+offset_right = 325.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Menu" type="VBoxContainer" parent="PanelContainer" unique_id=888930150]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 17
+
+[node name="Label" type="Label" parent="PanelContainer/Menu" unique_id=157556799]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 48
+text = "Level Cleared!"
+
+[node name="Buttons" type="HBoxContainer" parent="PanelContainer/Menu" unique_id=1581008433]
+custom_minimum_size = Vector2(575, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="NextButton" type="Button" parent="PanelContainer/Menu/Buttons" unique_id=1968206592]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(275, 92)
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 6
+text = "Next"
+script = ExtResource("1_0ixd3")
+
+[node name="MainMenuButton" type="Button" parent="PanelContainer/Menu/Buttons" unique_id=278881172]
+custom_minimum_size = Vector2(275, 92)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 6
+text = "Main Menu"
+script = ExtResource("1_0ixd3")
