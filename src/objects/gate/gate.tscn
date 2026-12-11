@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c0v12avulv44w" path="res://src/objects/gate/gate.gd" id="1_dx14u"]
 [ext_resource type="Material" uid="uid://cn8bv2etq4iy0" path="res://assets/levels/materials/placeholders/wall.tres" id="1_jwbtg"]
 [ext_resource type="Material" uid="uid://c5pr8o07fm85" path="res://assets/levels/materials/placeholders/door.tres" id="2_dx14u"]
-[ext_resource type="PackedScene" uid="uid://wm3akd7f63f7" path="res://src/objects/orb/orb.tscn" id="3_gjihy"]
+[ext_resource type="PackedScene" uid="uid://b5ngr764fr1y7" path="res://src/objects/orb/orb.tscn" id="3_gjihy"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0k70"]
 size = Vector3(1.3198242, 0.001, 3)
@@ -29,7 +29,7 @@ size = Vector3(0.5053711, 4, 6)
 material = ExtResource("2_dx14u")
 
 [node name="Slot" type="CSGSphere3D" parent="." unique_id=355611817]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38900924, 2, 4.095514)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38900924, 2, 4.1013885)
 operation = 2
 calculate_tangents = false
 
@@ -42,7 +42,7 @@ shape = SubResource("BoxShape3D_u0k70")
 debug_color = Color(0.8901961, 0.6, 0.7294118, 0.41960785)
 
 [node name="SlottedOrb" parent="Slot" unique_id=1920963404 instance=ExtResource("3_gjihy")]
-transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0.16871947, -0.02725172, 0)
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0.169, -0.086310506, 0)
 visible = false
 collision_layer = 0
 collision_mask = 1

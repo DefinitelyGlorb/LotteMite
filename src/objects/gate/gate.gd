@@ -10,7 +10,7 @@ func _ready() -> void:
 	prompt.text = "Press " + interact_key + " to interact"
 	prompt.name = "SlotPrompt"
 	prompt.set_anchors_preset(Control.PRESET_CENTER)
-
+	
 func interact() -> void:
 	var slots_filled = true
 	for slot in slots:
