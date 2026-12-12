@@ -6,6 +6,8 @@ extends CSGCombiner3D
 
 var prompt = Label.new()
 
+signal opened
+
 func _ready() -> void:
 	prompt.text = "Press " + interact_key + " to interact"
 	prompt.name = "SlotPrompt"
@@ -23,6 +25,7 @@ func interact() -> void:
 			slots_filled = false
 	if slots_filled:
 		%Door.operation = OPERATION_SUBTRACTION
+		opened.emit()
 
 func _on_slot_trigger_body_entered(body: Node3D) -> void:
 	if body.is_class("CharacterBody3D") and body.orbs > 0:
