@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cnydtxgwu6n82" path="res://src/levels/tutorial_level/tutorial_level.gd" id="1_yoy2g"]
 [ext_resource type="Material" uid="uid://eh75qyobma8f" path="res://assets/levels/materials/placeholders/platform.tres" id="2_v20xw"]
+[ext_resource type="Material" uid="uid://cnyp7csl5pfco" path="res://assets/levels/materials/placeholders/bridge.tres" id="3_crglm"]
 [ext_resource type="PackedScene" uid="uid://umwn0u60oo5n" path="res://src/objects/gate/gate.tscn" id="3_n3xkx"]
 [ext_resource type="Material" uid="uid://cn8bv2etq4iy0" path="res://assets/levels/materials/placeholders/wall.tres" id="3_vvhrd"]
 [ext_resource type="PackedScene" uid="uid://b5ngr764fr1y7" path="res://src/objects/orb/orb.tscn" id="4_ru1ey"]
@@ -55,7 +56,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.639694, 0.46759272, 0)
 use_collision = true
 collision_layer = 16
 size = Vector3(2, 1, 7)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform3" type="CSGBox3D" parent="Geometry/Platforms" unique_id=116001931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.639694, 2.9675927, -6)
@@ -76,14 +77,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.639694, 0.9675927, -5)
 use_collision = true
 collision_layer = 16
 size = Vector3(8, 2, 7)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform6" type="CSGBox3D" parent="Geometry/Platforms" unique_id=630956681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.639694, 2.9675927, -5)
 use_collision = true
 collision_layer = 16
 size = Vector3(6, 2, 7)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform7" type="CSGBox3D" parent="Geometry/Platforms" unique_id=1970631574]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.139694, 1.9675927, 7)
@@ -97,42 +98,42 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -44.
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 2, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform9" type="CSGBox3D" parent="Geometry/Platforms" unique_id=1471527836]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.639694, 7.4675927, 1)
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 1, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform10" type="CSGBox3D" parent="Geometry/Platforms" unique_id=305690259]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.639694, -8.532408, 6)
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 1, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform11" type="CSGBox3D" parent="Geometry/Platforms" unique_id=1781679914]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.639694, -6.5324078, 1)
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 1, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform12" type="CSGBox3D" parent="Geometry/Platforms" unique_id=2051302565]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.639694, -4.5324078, -3)
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 1, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform13" type="CSGBox3D" parent="Geometry/Platforms" unique_id=787949691]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.639694, -2.5324078, -7)
 use_collision = true
 collision_layer = 16
 size = Vector3(3, 1, 3)
-material = ExtResource("2_v20xw")
+material = ExtResource("3_crglm")
 
 [node name="Platform14" type="CSGBox3D" parent="Geometry/Platforms" unique_id=1968816480]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.189636, -10.5, 0)
@@ -185,13 +186,6 @@ collision_layer = 16
 size = Vector3(1, 12, 19)
 material = ExtResource("3_vvhrd")
 
-[node name="Wall8" type="CSGBox3D" parent="Geometry/Walls" unique_id=188568543]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.294617, 10.49049, 0)
-use_collision = true
-collision_layer = 16
-size = Vector3(0.49035645, 3, 19)
-material = ExtResource("3_vvhrd")
-
 [node name="Wall9" type="CSGBox3D" parent="Geometry/Walls" unique_id=78316324]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.901436, 5.99049, 0)
 use_collision = true
@@ -202,6 +196,7 @@ material = ExtResource("3_vvhrd")
 [node name="Gates" type="Node3D" parent="Geometry" unique_id=572647536]
 
 [node name="Gate" parent="Geometry/Gates" unique_id=672847963 instance=ExtResource("3_n3xkx")]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.300934, 0, 0.016527891)
 
 [node name="Objects" type="Node3D" parent="." unique_id=591007705]
