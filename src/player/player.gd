@@ -46,6 +46,7 @@ func _process(_delta: float) -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact"):
+		print(orbs)
 		var prompt = get_tree().root.find_child("*Prompt", true, false)
 		if prompt != null and prompt.is_class(&'Label'):
 			interact(prompt)
@@ -74,7 +75,7 @@ func use_orb() -> void:
 func _on_interactbox_body_entered(body: Node3D) -> void:
 	if body.has_method("collect"):
 		body.collect()
-		if body.name == "Orb" :
+		if "Orb" in body.name :
 			collect_orb()
 	
 func _on_hurtbox_body_entered(body: Node3D) -> void:

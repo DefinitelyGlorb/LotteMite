@@ -55,6 +55,7 @@ debug_color = Color(0.86183494, 0.34409165, 0.29379618, 0.41960785)
 [node name="CameraPivot" type="Node3D" parent="." unique_id=1032307619]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 1.4085749, 0)
+visible = false
 
 [node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=942109551]
 collision_mask = 16
