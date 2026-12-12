@@ -7,7 +7,6 @@ func _ready() -> void:
 	%LookSensitivitySlider.value = PlayerSettings.get_setting(&'look_sensitivity')
 		
 func _on_back_button_pressed() -> void:
-	await %BackButton.sfx_player.finished
 	queue_free()
 	if get_parent().process_mode == 1:
 		get_tree().paused = false

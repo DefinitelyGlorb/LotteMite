@@ -50,7 +50,7 @@ custom_minimum_size = Vector2(275, 92)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
-text = "Exit Level"
+text = "Next Level"
 script = ExtResource("2_i70bi")
 
 [node name="RightRow" type="VBoxContainer" parent="PanelContainer/Buttons" unique_id=834405548]

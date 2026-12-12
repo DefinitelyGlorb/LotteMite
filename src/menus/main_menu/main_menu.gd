@@ -2,12 +2,15 @@ extends Control
 
 @onready var settings = preload("res://src/menus/settings_menu/settings_menu.tscn")
 @onready var tutorial_level = preload("res://src/levels/tutorial_level/tutorial_level.tscn")
+@onready var new_level
 
+func _ready() -> void:
+	new_level = tutorial_level.instantiate()
+	
 func _on_start_button_pressed() -> void:
 	if %AudioStreamPlayer.playing:
 		%AudioStreamPlayer.stop()
 		
-	var new_level = tutorial_level.instantiate()
 	get_node("../../Levels").add_child(new_level)
 	queue_free()
 
