@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b5ngr764fr1y7" path="res://src/objects/orb/orb.tscn" id="3_gjihy"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0k70"]
-size = Vector3(1.3198242, 0.001, 3)
+size = Vector3(2, 0.001, 2)
 
 [node name="Gate" type="CSGCombiner3D" unique_id=672847963]
 use_collision = true
@@ -14,10 +14,10 @@ collision_layer = 16
 script = ExtResource("1_dx14u")
 
 [node name="Wall" type="CSGBox3D" parent="." unique_id=1275983721]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 use_collision = true
 collision_layer = 16
-size = Vector3(0.5, 9, 17)
+size = Vector3(0.5, 15, 20)
 material = ExtResource("1_jwbtg")
 
 [node name="Door" type="CSGBox3D" parent="." unique_id=634747554]
@@ -37,7 +37,7 @@ calculate_tangents = false
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61099076, -2, -0.09551382)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Slot/SlotTrigger" unique_id=922990392]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14999998, 0.00049996376, 0.07700014)
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.05, 0.077)
 shape = SubResource("BoxShape3D_u0k70")
 debug_color = Color(0.8901961, 0.6, 0.7294118, 0.41960785)
 
